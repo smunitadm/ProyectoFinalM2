@@ -1,0 +1,437 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="./assets/css/style.css">
+    <title>Document</title>
+</head>
+
+<body>
+    <nav class="navbar navbar-expand-md bg-body-tertiary">
+        <div class="container-fluid">
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse"
+                data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false"
+                aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-md-0">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#PerfilProfesional">Perfil profesional</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#FormacionAcademica">Formación Académica</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#ExperienciaLaboral">Experiencia laboral</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#HabilidadesDestacadas">Habilidades destacadas</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#DatosDeContacto">Datos de Contacto</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <header class="hero position-relative text-white">
+        <div class="position-absolute top-0 start-0 w-100 h-100 bg-dark opacity-50"></div>
+
+        <div class="container position-relative py-5 text-center">
+            <h1 class="display-5 fw-bold">Soledad Valentina Munita Del Mauro</h1>
+            <p class="lead mb-2">Tecnóloga Médica, Aventurera y Desarrolladora Full-Stack Python</p>
+        </div>
+
+        <img src="./assets/img/20230128_170742.jpg" alt="FotoPersonal"
+            class="hero__avatar position-absolute top-100 start-50 rounded-circle shadow border border-5 border-white" />
+    </header>
+
+
+    <section class="DatosContacto">
+        <div class="container text-center pb-5" id="DatosDeContacto">
+            <h2>Datos de contacto</h2>
+
+            <div class="d-flex flex-wrap flex-md-nowrap justify-content-center gap-2 gap-md-4 py-2">
+                <a href="https://www.linkedin.com/in/soledad-munita-del-mauro/"
+                    class="btn btn-outline-dark rounded-circle d-inline-flex align-items-center justify-content-center p-2 p-md-3 fs-4 fs-md-3"
+                    target="_blank" rel="noopener noreferrer" aria-label="LinkedIn">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor"
+                        class="bi bi-linkedin" viewBox="0 0 16 16">
+                        <path
+                            d="M0 1.146C0 .513.526 0 1.175 0h13.65C15.474 0 16 .513 16 1.146v13.708c0 .633-.526 1.146-1.175 1.146H1.175C.526 16 0 15.487 0 14.854zm4.943 12.248V6.169H2.542v7.225zm-1.2-8.212c.837 0 1.358-.554 1.358-1.248-.015-.709-.52-1.248-1.342-1.248S2.4 3.226 2.4 3.934c0 .694.521 1.248 1.327 1.248zm4.908 8.212V9.359c0-.216.016-.432.08-.586.173-.431.568-.878 1.232-.878.869 0 1.216.662 1.216 1.634v3.865h2.401V9.25c0-2.22-1.184-3.252-2.764-3.252-1.274 0-1.845.7-2.165 1.193v.025h-.016l.016-.025V6.169h-2.4c.03.678 0 7.225 0 7.225z" />
+                    </svg>
+                </a>
+
+                <a href="mailto:smunitadm@gmail.com"
+                    class="btn btn-outline-dark rounded-circle d-inline-flex align-items-center justify-content-center p-2 p-md-3 fs-4 fs-md-3"
+                    rel="noopener noreferrer" aria-label="Email">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor"
+                        class="bi bi-envelope-at" viewBox="0 0 16 16">
+                        <path
+                            d="M2 2a2 2 0 0 0-2 2v8.01A2 2 0 0 0 2 14h5.5a.5.5 0 0 0 0-1H2a1 1 0 0 1-.966-.741l5.64-3.471L8 9.583l7-4.2V8.5a.5.5 0 0 0 1 0V4a2 2 0 0 0-2-2zm3.708 6.208L1 11.105V5.383zM1 4.217V4a1 1 0 0 1 1-1h12a1 1 0 0 1 1 1v.217l-7 4.2z" />
+                        <path
+                            d="M14.247 14.269c1.01 0 1.587-.857 1.587-2.025v-.21C15.834 10.43 14.64 9 12.52 9h-.035C10.42 9 9 10.36 9 12.432v.214C9 14.82 10.438 16 12.358 16h.044c.594 0 1.018-.074 1.237-.175v-.73c-.245.11-.673.18-1.18.18h-.044c-1.334 0-2.571-.788-2.571-2.655v-.157c0-1.657 1.058-2.724 2.64-2.724h.04c1.535 0 2.484 1.05 2.484 2.326v.118c0 .975-.324 1.39-.639 1.39-.232 0-.41-.148-.41-.42v-2.19h-.906v.569h-.03c-.084-.298-.368-.63-.954-.63-.778 0-1.259.555-1.259 1.4v.528c0 .892.49 1.434 1.26 1.434.471 0 .896-.227 1.014-.643h.043c.118.42.617.648 1.12.648m-2.453-1.588v-.227c0-.546.227-.791.573-.791.297 0 .572.192.572.708v.367c0 .573-.253.744-.564.744-.354 0-.581-.215-.581-.8Z" />
+                    </svg>
+                </a>
+
+                <a href="tel:+56973997499"
+                    class="btn btn-outline-dark rounded-circle d-inline-flex align-items-center justify-content-center p-2 p-md-3 fs-4 fs-md-3"
+                    aria-label="Teléfono">
+                    <svg xmlns="http://www.w3.org/2000/svg" width="1em" height="1em" fill="currentColor"
+                        class="bi bi-telephone" viewBox="0 0 16 16">
+                        <path
+                            d="M3.654 1.328a.678.678 0 0 0-1.015-.063L1.605 2.3c-.483.484-.661 1.169-.45 1.77a17.6 17.6 0 0 0 4.168 6.608 17.6 17.6 0 0 0 6.608 4.168c.601.211 1.286.033 1.77-.45l1.034-1.034a.678.678 0 0 0-.063-1.015l-2.307-1.794a.68.68 0 0 0-.58-.122l-2.19.547a1.75 1.75 0 0 1-1.657-.459L5.482 8.062a1.75 1.75 0 0 1-.46-1.657l.548-2.19a.68.68 0 0 0-.122-.58zM1.884.511a1.745 1.745 0 0 1 2.612.163L6.29 2.98c.329.423.445.974.315 1.494l-.547 2.19a.68.68 0 0 0 .178.643l2.457 2.457a.68.68 0 0 0 .644.178l2.189-.547a1.75 1.75 0 0 1 1.494.315l2.306 1.794c.829.645.905 1.87.163 2.611l-1.034 1.034c-.74.74-1.846 1.065-2.877.702a18.6 18.6 0 0 1-7.01-4.42 18.6 18.6 0 0 1-4.42-7.009c-.362-1.03-.037-2.137.703-2.877z" />
+                    </svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <section>
+        <div class="container Texto1">
+            <div class="row">
+                <div class="col-12 col-lg-4">
+                    <div class="pe-3 DisenoCaja1" id="PerfilProfesional">
+                        <h2 class="DisenoTitulo1">Perfil profesional</h2>
+                        <p>
+                            Profesional de la salud y del turismo con sólida formación en Tecnología Médica, Masoterapia
+                            y experiencia
+                            internacional en atención al cliente. Combinación de pensamiento analítico y habilidades
+                            interpersonales,
+                            orientada al servicio, la eficiencia y la mejora continua. Mayor experiencia obtenida en la
+                            Unidad de
+                            Medicina Transfusional del Hospital de Niños Roberto del Río, con aprendizaje de disciplina,
+                            fuerte ética
+                            laboral y prolijidad. La experiencia laboral en Nueva Zelanda fortaleció carácter y
+                            habilidades intrínsecas
+                            de empatía y eficiencia.
+                        </p>
+                    </div>
+
+                    <div class="pe-3 DisenoCaja1" id="HabilidadesDestacadas">
+                        <h2 class="DisenoTitulo1">Habilidades</h2>
+
+                        <h3 class="mt-2 txtHabilidad">Habilidades blandas</h3>
+                        <div id="HBlandas" class="carousel slide" data-bs-ride="carousel" data-bs-wrap="true"
+                            data-bs-interval="3000">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#HBlandas" data-bs-slide-to="0" class="active"
+                                    aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#HBlandas" data-bs-slide-to="1"
+                                    aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#HBlandas" data-bs-slide-to="2"
+                                    aria-label="Slide 3"></button>
+                                <button type="button" data-bs-target="#HBlandas" data-bs-slide-to="3"
+                                    aria-label="Slide 4"></button>
+                                <button type="button" data-bs-target="#HBlandas" data-bs-slide-to="4"
+                                    aria-label="Slide 5"></button>
+                                <button type="button" data-bs-target="#HBlandas" data-bs-slide-to="5"
+                                    aria-label="Slide 6"></button>
+                            </div>
+
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="./assets/img/01_comunicacion_empatia.jpg" class="d-block w-100"
+                                        alt="Comunicacion" />
+                                    <div class="carousel-caption d-block text-dark bottom-0 pb-1">
+                                        <p class="mb-0">Comunicación efectiva y empatía multicultural</p>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="./assets/img/02_equipo_liderazgo.jpg" class="d-block w-100"
+                                        alt="Equipo" />
+                                    <div class="carousel-caption d-block text-dark bottom-0 pb-1">
+                                        <p class="mb-0">Trabajo en equipo y liderazgo colaborativo</p>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="./assets/img/03_aprendizaje_adapt.jpg" class="d-block w-100"
+                                        alt="Aprendizaje" />
+                                    <div class="carousel-caption d-block text-dark bottom-0 pb-1">
+                                        <p class="mb-0">Capacidad de aprendizaje rápido y adaptación tecnológica</p>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="./assets/img/04_alta_demanda.jpg" class="d-block w-100" alt="Demanda" />
+                                    <div class="carousel-caption d-block text-dark bottom-0 pb-1">
+                                        <p class="mb-0">Trabajo en lugares de alta demanda</p>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="./assets/img/05_organizacion_prior.jpg" class="d-block w-100"
+                                        alt="Organizacion" />
+                                    <div class="carousel-caption d-block text-dark bottom-0 pb-1">
+                                        <p class="mb-0">Organización efectiva y prioritaria</p>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="./assets/img/06_ojo_detalle.jpg" class="d-block w-100" alt="Detalle" />
+                                    <div class="carousel-caption d-block text-dark bottom-0 pb-1">
+                                        <p class="mb-0">Ojo al detalle y perfeccionismo</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button class="carousel-control-prev d-none d-md-flex" type="button"
+                                data-bs-target="#HBlandas" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+
+                            <button class="carousel-control-next d-none d-md-flex" type="button"
+                                data-bs-target="#HBlandas" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+
+                        <h3 class="mt-3 txtHabilidad">Habilidades Técnicas</h3>
+                        <div id="HTecnicas" class="carousel slide" data-bs-ride="carousel" data-bs-wrap="true"
+                            data-bs-interval="3000">
+                            <div class="carousel-indicators">
+                                <button type="button" data-bs-target="#HTecnicas" data-bs-slide-to="0" class="active"
+                                    aria-current="true" aria-label="Slide 1"></button>
+                                <button type="button" data-bs-target="#HTecnicas" data-bs-slide-to="1"
+                                    aria-label="Slide 2"></button>
+                                <button type="button" data-bs-target="#HTecnicas" data-bs-slide-to="2"
+                                    aria-label="Slide 3"></button>
+                                <button type="button" data-bs-target="#HTecnicas" data-bs-slide-to="3"
+                                    aria-label="Slide 4"></button>
+                                <button type="button" data-bs-target="#HTecnicas" data-bs-slide-to="4"
+                                    aria-label="Slide 5"></button>
+                                <button type="button" data-bs-target="#HTecnicas" data-bs-slide-to="5"
+                                    aria-label="Slide 6"></button>
+                            </div>
+
+                            <div class="carousel-inner">
+                                <div class="carousel-item active">
+                                    <img src="./assets/img/01_excel_avanzado.jpg" class="d-block w-100" alt="ExcelA" />
+                                    <div class="carousel-caption d-block text-dark bottom-0 pb-1">
+                                        <p class="mb-0">Excel Avanzado y PoweBI</p>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="./assets/img/02_mysql.png" class="d-block w-100" alt="MySQL" />
+                                    <div class="carousel-caption d-block text-dark bottom-0 pb-1">
+                                        <p class="mb-0">MySQL</p>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="./assets/img/03_frontend.jpg" class="d-block w-100" alt="FrontEnd" />
+                                    <div class="carousel-caption d-block text-dark bottom-0 pb-1">
+                                        <p class="mb-0">Herramientras front end: HTML, CSS y Java Script</p>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="./assets/img/04_git_github.jpg" class="d-block w-100" alt="Git" />
+                                    <div class="carousel-caption d-block text-dark bottom-0 pb-1">
+                                        <p class="mb-0">Git, Git-hub</p>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="./assets/img/05_python.jpg" class="d-block w-100" alt="Python" />
+                                    <div class="carousel-caption d-block text-dark bottom-0 pb-1">
+                                        <p class="mb-0">Actualmente desarrollando lenguaje informático Python</p>
+                                    </div>
+                                </div>
+
+                                <div class="carousel-item">
+                                    <img src="./assets/img/06_escritura.jpg" class="d-block w-100" alt="Escritura" />
+                                    <div class="carousel-caption d-block text-dark bottom-0 pb-1">
+                                        <p class="mb-0">Escritura creativa</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <button class="carousel-control-prev d-none d-md-flex" type="button"
+                                data-bs-target="#HTecnicas" data-bs-slide="prev">
+                                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Previous</span>
+                            </button>
+
+                            <button class="carousel-control-next d-none d-md-flex" type="button"
+                                data-bs-target="#HTecnicas" data-bs-slide="next">
+                                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+                                <span class="visually-hidden">Next</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-12 col-lg-8 Alineacion1">
+                    <div id="FormacionAcademica">
+                        <h2 class="py-4">Formación Académica</h2>
+                        <ul class="mt-4">
+                            <li>Universidad Diego Portales- Tecnóloga Médica, con mención en Laboratorio Clínico,
+                                Hematología y Medicina Transfusional.</li>
+                            <li>Instituto AIEP-Técnico en Masoterapia</li>
+                            <li>Actualmente cursando Full-Stack Python en Sence y Bootcamp Análisis de datos en
+                                IPS-datax</li>
+                        </ul>
+                    </div>
+
+                    <div id="ExperienciaLaboral">
+                        <h2 class="py-4">Experiencia laboral</h2>
+
+                        <div class="mt-4">
+                            <div class="row g-2 g-md-3 align-items-start">
+                                <div class="col-12 col-md-8">
+                                    <p class="h4">AI trainer</p>
+                                    <p class="text-muted h6"><small>DataAnnotation</small></p>
+                                </div>
+
+                                <div class="col-12 col-md-4 AlineacionGadgets text-md-end">
+                                    <div class="d-flex align-items-center gap-2 justify-content-md-end">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-calendar" viewBox="0 0 16 16">
+                                            <path
+                                                d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z" />
+                                        </svg>
+                                        <p class="mb-0">(Ago 2025 - Actualidad)</p>
+                                    </div>
+
+                                    <div class="d-flex align-items-center gap-2 justify-content-md-end">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-pin-map-fill" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd"
+                                                d="M3.1 11.2a.5.5 0 0 1 .4-.2H6a.5.5 0 0 1 0 1H3.75L1.5 15h13l-2.25-3H10a.5.5 0 0 1 0-1h2.5a.5.5 0 0 1 .4.2l3 4a.5.5 0 0 1-.4.8H.5a.5.5 0 0 1-.4-.8z" />
+                                            <path fill-rule="evenodd"
+                                                d="M4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999z" />
+                                        </svg>
+                                        <p class="mb-0 py-2">Remoto</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <ul class="vineta">
+                                <li class="MarcadorBonito">Evaluación de outputs de modelos de IA</li>
+                                <li class="MarcadorBonito">Detección y documentación de errores</li>
+                                <li class="MarcadorBonito">Mejora iterativa del rendimiento</li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-4">
+                            <div class="row g-2 g-md-3 align-items-start">
+                                <div class="col-12 col-md-8">
+                                    <p class="h4">Recepcionista / Mucama</p>
+                                    <p class="text-muted h6"><small>TOP10 Holiday Park</small></p>
+                                </div>
+
+                                <div class="col-12 col-md-4 AlineacionGadgets text-md-end">
+                                    <div class="d-flex align-items-center gap-2 justify-content-md-end">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-calendar" viewBox="0 0 16 16">
+                                            <path
+                                                d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z" />
+                                        </svg>
+                                        <p class="mb-0">(Sep 2024 - Feb 2025)</p>
+                                    </div>
+
+                                    <div class="d-flex align-items-center gap-2 justify-content-md-end">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-pin-map-fill" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd"
+                                                d="M3.1 11.2a.5.5 0 0 1 .4-.2H6a.5.5 0 0 1 0 1H3.75L1.5 15h13l-2.25-3H10a.5.5 0 0 1 0-1h2.5a.5.5 0 0 1 .4.2l3 4a.5.5 0 0 1-.4.8H.5a.5.5 0 0 1-.4-.8z" />
+                                            <path fill-rule="evenodd"
+                                                d="M4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999z" />
+                                        </svg>
+                                        <p class="mb-0 py-2">Queenstown, NZ</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <ul class="vineta">
+                                <li class="MarcadorBonito">Atención a clientes internacionales y gestión de reservas.
+                                </li>
+                                <li class="MarcadorBonito">Ventas, manejo de pago electrónico y en efectivo y flujo de
+                                    caja.</li>
+                                <li class="MarcadorBonito">Coordinación de actividades turísticas y resolución de
+                                    solicitudes en inglés y español.</li>
+                                <li class="MarcadorBonito">Aseo superficial y profundo de habitaciones y espacios
+                                    comunes en un entorno acelerado y de gran exigencia.</li>
+                                <li class="MarcadorBonito">Reconocida por excelencia en atención al cliente (reseña
+                                    promedio 4.5).</li>
+                            </ul>
+                        </div>
+
+                        <div class="mt-4">
+                            <div class="row callout g-2 g-md-3 align-items-start">
+                                <div class="col-12 col-md-8">
+                                    <p class="h4">Tecnóloga Médica</p>
+                                    <p class="text-muted h6"><small>Hospital Roberto del Río</small></p>
+                                </div>
+
+                                <div class="col-12 col-md-4 AlineacionGadgets text-md-end">
+                                    <div class="d-flex align-items-center gap-2 justify-content-md-end">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-calendar" viewBox="0 0 16 16">
+                                            <path
+                                                d="M3.5 0a.5.5 0 0 1 .5.5V1h8V.5a.5.5 0 0 1 1 0V1h1a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2V3a2 2 0 0 1 2-2h1V.5a.5.5 0 0 1 .5-.5M1 4v10a1 1 0 0 0 1 1h12a1 1 0 0 0 1-1V4z" />
+                                        </svg>
+                                        <p class="mb-0">(Jun 2021 - Feb 2023)</p>
+                                    </div>
+
+                                    <div class="d-flex align-items-center gap-2 justify-content-md-end">
+                                        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16"
+                                            fill="currentColor" class="bi bi-pin-map-fill" viewBox="0 0 16 16">
+                                            <path fill-rule="evenodd"
+                                                d="M3.1 11.2a.5.5 0 0 1 .4-.2H6a.5.5 0 0 1 0 1H3.75L1.5 15h13l-2.25-3H10a.5.5 0 0 1 0-1h2.5a.5.5 0 0 1 .4.2l3 4a.5.5 0 0 1-.4.8H.5a.5.5 0 0 1-.4-.8z" />
+                                            <path fill-rule="evenodd"
+                                                d="M4 4a4 4 0 1 1 4.5 3.969V13.5a.5.5 0 0 1-1 0V7.97A4 4 0 0 1 4 3.999z" />
+                                        </svg>
+                                        <p class="mb-0 py-2">Santiago, Chile</p>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <ul class="vineta">
+                                <li class="MarcadorBonito">Procesamiento manual y semiautomatizado de muestras para
+                                    exámenes inmunohematológico y con control de calidad.</li>
+                                <li class="MarcadorBonito">Transfusión de productos sanguíneos y atención de pacientes
+                                    hemofílicos.</li>
+                                <li class="MarcadorBonito">Colaboración con el equipo médico en diagnóstico y validación
+                                    de resultados.</li>
+                                <li class="MarcadorBonito">Manejo de e-Delphyn para validación de resultados y envío de
+                                    unidades a transfundir.</li>
+                                <li class="MarcadorBonito">Atención de urgencias con eficacia y rapidez en un ambiente
+                                    multidisciplinario.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer-site">
+        <p class="mb-0 pt-3">
+            © 2026 Soledad Valentina Munita del Mauro — Santiago, Chile. Todos los derechos reservados.
+        </p>
+    </footer>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"
+        integrity="sha256-/JqT3SQfawRcv/BIHPThkBvs0OEvtFFmqPF/lYI/Cxo=" crossorigin="anonymous"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"
+        integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI"
+        crossorigin="anonymous"></script>
+    <script src="./assets/js/script.js"></script>
+</body>
+
+</html>

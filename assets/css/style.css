@@ -1,0 +1,251 @@
+:root {
+  --avatar-size: clamp(120px, 28vw, 250px);
+  --avatar-gap: 0.5rem;
+}
+
+html {
+  font-size: clamp(14px, 0.4vw + 12.5px, 16px);
+}
+
+body {
+  line-height: 1.5;
+}
+
+h2 {
+  padding-bottom: 10px;
+  text-align: center;
+}
+
+h3 {
+  font-size: large;
+}
+
+.fondopres {
+  padding: 100px 0px 20px;
+}
+
+.hero {
+  background-image: url("../img/Background_1.png");
+  background-size: cover;
+  background-position: center;
+  min-height: 55vh;
+  margin-bottom: calc(var(--avatar-size) * 0.5 + 1.25rem);
+}
+
+header.position-relative {
+  padding-bottom: calc(var(--avatar-size) / 2 + var(--avatar-gap));
+}
+
+.hero__avatar {
+  width: var(--avatar-size);
+  height: var(--avatar-size);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: 50% 15%;
+  transform: translate(-50%, -50%);
+}
+
+header.position-relative>img.rounded-circle {
+  width: var(--avatar-size);
+  height: var(--avatar-size);
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: 50% 15%;
+}
+
+.DatosContacto {
+  padding-top: 0;
+}
+
+.Texto1 {
+  text-align: justify;
+}
+
+.Alineacion1 {
+  text-align: justify;
+}
+
+.AlineacionGadgets {
+  font-size: small;
+}
+
+.DisenoCaja1 {
+  background-color: rgba(132, 100, 163, 0.74);
+  padding-left: 15px;
+  padding-bottom: 5px;
+}
+
+.DisenoTitulo1 {
+  background-color: rgb(255, 252, 82);
+}
+
+.txtHabilidad {
+  text-align: center;
+}
+
+.vineta {
+  list-style-type: circle;
+}
+
+#HBlandas .carousel-item img,
+#HTecnicas .carousel-item img {
+  height: clamp(180px, 30vw, 240px);
+  width: 100%;
+  object-fit: contain;
+}
+
+#HBlandas .carousel-indicators,
+#HTecnicas .carousel-indicators {
+  display: none !important;
+}
+
+.nav-link.is-hovered,
+.nav-link.is-active {
+  background-color: rgb(57, 34, 143) !important;
+  color: #c6c4e4;
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(12px);
+  transition: opacity 420ms ease, transform 420ms ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.titulo-hover-center {
+  position: relative;
+  display: block;
+  width: fit-content;
+  max-width: 100%;
+  margin: 0 auto;
+  padding-bottom: 6px;
+  text-align: center;
+}
+
+.titulo-hover-center::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 0;
+  background: currentColor;
+  opacity: 0.55;
+  transition: width 220ms ease;
+}
+
+.titulo-hover-center:hover::after {
+  width: 100%;
+}
+
+.titulo-hover-left {
+  padding-bottom: 4px;
+  background-image: linear-gradient(#9a9a9a, #9a9a9a);
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 0 3px;
+  transition: background-size 220ms ease;
+  width: fit-content;
+  max-width: 100%;
+}
+
+.titulo-hover-left:hover {
+  background-size: 100% 3px;
+}
+
+.footer-site {
+  padding: 18px 12px;
+  text-align: center;
+  background-color: #f5f5f5;
+  color: #222;
+  border-top: 1px solid #ddd;
+}
+
+body.dark-mode {
+  background-color: #000 !important;
+  color: #e6e6e6 !important;
+}
+
+body.dark-mode .text-muted {
+  color: #bdbdbd !important;
+}
+
+body.dark-mode .DisenoCaja1 {
+  background-color: #cfcfcf;
+  color: #111;
+  border: 0px !important;
+}
+
+body.dark-mode .DisenoTitulo1 {
+  background-color: #000;
+  color: #e6e6e6;
+}
+
+body.dark-mode .navbar {
+  background-color: #111 !important;
+
+  --bs-navbar-color: #e6e6e6;
+  --bs-navbar-hover-color: #ffffff;
+  --bs-navbar-active-color: #ffffff;
+  --bs-navbar-disabled-color: #9a9a9a;
+
+  --bs-navbar-brand-color: #ffffff;
+  --bs-navbar-brand-hover-color: #ffffff;
+}
+
+body.dark-mode .nav-link {
+  color: #e6e6e6 !important;
+}
+
+body.dark-mode .nav-link:hover,
+body.dark-mode .nav-link.is-hovered {
+  color: blue !important;
+}
+
+body.dark-mode .navbar .nav-link,
+body.dark-mode .navbar .nav-link:visited {
+  color: var(--bs-navbar-color) !important;
+}
+
+body.dark-mode .navbar .nav-link:hover,
+body.dark-mode .navbar .nav-link:focus {
+  color: var(--bs-navbar-hover-color) !important;
+}
+
+body.dark-mode a,
+body.dark-mode a:visited {
+  color: #bcd7ff;
+}
+
+body.dark-mode a:hover {
+  color: blue;
+}
+
+body.dark-mode .btn-outline-dark {
+  color: #e6e6e6 !important;
+  border-color: #e6e6e6 !important;
+}
+
+body.dark-mode .btn-outline-dark:hover {
+  background-color: #e6e6e6 !important;
+  color: #000 !important;
+}
+
+body.dark-mode .navbar-toggler {
+  border-color: #e6e6e6 !important;
+}
+
+body.dark-mode .navbar-toggler-icon {
+  filter: invert(1);
+}
+
+body.dark-mode .footer-site {
+  background-color: #111;
+  color: #e6e6e6;
+  border-top: 1px solid #2a2a2a;
+}
+
